@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rumbo. — Navegación GPS para Android</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f0e13;
+      --card: #191722;
+      --purple: #9B42A8;
+      --purple-light: #b85ec6;
+      --text: #f5f4f8;
+      --muted: #a6a1b5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: radial-gradient(circle at top, #261630 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 720px;
+      width: 100%;
+      text-align: center;
+    }
+    .app-icon {
+      width: 116px;
+      height: 116px;
+      margin: 0 auto 22px;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 18px 40px rgba(155, 66, 168, 0.35);
+      border: 2px solid rgba(255, 255, 255, 0.12);
+      display: flex;
+      flex-direction: column;
+    }
+    .icon-top {
+      background: #ffffff;
+      color: var(--purple);
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 2px;
+      padding: 4px 0;
+    }
+    .icon-bottom {
+      background: var(--purple);
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Monoton', cursive;
+      font-size: 56px;
+      color: #ffffff;
+      line-height: 1;
+    }
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      letter-spacing: -1px;
+      margin-bottom: 10px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(155, 66, 168, 0.2);
+      color: #e2a4ec;
+      border: 1px solid rgba(155, 66, 168, 0.45);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      line-height: 1.6;
+      max-width: 540px;
+      margin: 0 auto 30px;
+    }
+    .download-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: linear-gradient(135deg, var(--purple) 0%, #7c2e88 100%);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 16px 34px;
+      border-radius: 999px;
+      box-shadow: 0 12px 30px rgba(155, 66, 168, 0.45);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .download-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 36px rgba(155, 66, 168, 0.6);
+    }
+    .meta {
+      margin-top: 12px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-top: 44px;
+      text-align: left;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 20px;
+      padding: 20px;
+    }
+    .card h3 {
+      font-size: 1rem;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+    .card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .steps {
+      margin-top: 36px;
+      background: rgba(255, 255, 255, 0.03);
+      border-radius: 20px;
+      padding: 22px;
+      text-align: left;
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    .steps strong { color: #fff; }
+    footer {
+      margin-top: 44px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="app-icon">
+      <div class="icon-top">ALPHA</div>
+      <div class="icon-bottom">R</div>
+    </div>
+
+    <div class="badge">VERSIÓN ALPHA v1.0 • ANDROID</div>
+    <h1>Rumbo.</h1>
+    <p class="subtitle">
+      Navegación GPS ligera, rápida y sin suscripciones. Mapas vectoriales en tiempo real, guía por voz en español, alerta de radares y atajos inteligentes.
+    </p>
+
+    <!-- REEMPLAZÁ EL HREF DE ABAJO POR EL LINK DE TU RELEASE EN GITHUB -->
+    <a class="download-btn" href="PEGA_AQUI_EL_LINK_DE_TU_RUMBO_APK">
+      <span>⬇ Descargar Rumbo. (APK)</span>
+    </a>
+    <div class="meta">Android 8.0 o superior • 100% Gratuita • Sin anuncios</div>
+
+    <div class="features">
+      <div class="card">
+        <h3>Guía por voz en español</h3>
+        <p>Indicaciones giro a giro claras con distancia exacta y nombre de cada calle o autopista.</p>
+      </div>
+      <div class="card">
+        <h3>Alerta de radares</h3>
+        <p>Detección anticipada de cámaras de velocidad y fotomultas de semáforo en tu recorrido.</p>
+      </div>
+      <div class="card">
+        <h3>Casa, Trabajo y Favoritos</h3>
+        <p>Guardá tus destinos frecuentes en el dispositivo para iniciar ruta con un solo toque.</p>
+      </div>
+      <div class="card">
+        <h3>Mapa claro y oscuro</h3>
+        <p>Diseño Material 3 adaptado automáticamente al tema de tu teléfono y cámara 3D en ruta.</p>
+      </div>
+    </div>
+
+    <div class="steps">
+      <strong>Cómo instalar en tu Android:</strong><br>
+      1. Tocá el botón <strong>Descargar Rumbo. (APK)</strong>.<br>
+      2. Abrí el archivo descargado desde tus notificaciones o la carpeta Descargas.<br>
+      3. Si Android te pide permiso para instalar desde el navegador, tocá <strong>Configuración -> Permitir</strong> y luego <strong>Instalar</strong>.
+    </div>
+
+    <footer>Rumbo. Alpha • Desarrollada para Android</footer>
+  </div>
+</body>
+</html>
