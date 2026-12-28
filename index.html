@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://googleapis.com">
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link href="https://googleapis.com" rel="stylesheet">
+  <link href="https://googleapis.com" rel="stylesheet" />
   <style>
     :root {
       --bg: #0f0e13;
@@ -19,7 +20,7 @@
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: 'Montserrat', sans-serif;
+      font-family: 'Google Sans', 'Product Sans', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       background: radial-gradient(circle at top, #261630 0%, var(--bg) 55%);
       color: var(--text);
       min-height: 100vh;
@@ -27,6 +28,20 @@
       flex-direction: column;
       align-items: center;
       padding: 40px 20px;
+    }
+    .material-symbols-rounded {
+      font-family: 'Material Symbols Rounded';
+      font-weight: normal;
+      font-style: normal;
+      font-size: 22px;
+      line-height: 1;
+      letter-spacing: normal;
+      text-transform: none;
+      display: inline-block;
+      white-space: nowrap;
+      word-wrap: normal;
+      direction: ltr;
+      -webkit-font-smoothing: antialiased;
     }
     .container {
       max-width: 720px;
@@ -41,32 +56,12 @@
       overflow: hidden;
       box-shadow: 0 18px 40px rgba(155, 66, 168, 0.35);
       border: 2px solid rgba(255, 255, 255, 0.12);
-      display: flex;
-      flex-direction: column;
-    }
-    .icon-top {
-      background: #ffffff;
-      color: var(--purple);
-      font-weight: 800;
-      font-size: 13px;
-      letter-spacing: 2px;
-      padding: 4px 0;
-    }
-    .icon-bottom {
-      background: var(--purple);
-      flex: 1;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: 'Monoton', cursive;
-      font-size: 56px;
-      color: #ffffff;
-      line-height: 1;
+      object-fit: cover;
     }
     h1 {
       font-size: 2.8rem;
-      font-weight: 800;
-      letter-spacing: -1px;
+      font-weight: 700;
+      letter-spacing: -0.8px;
       margin-bottom: 10px;
     }
     .badge {
@@ -91,7 +86,7 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 12px;
+      gap: 10px;
       background: linear-gradient(135deg, var(--purple) 0%, #7c2e88 100%);
       color: #fff;
       text-decoration: none;
@@ -153,18 +148,18 @@
   </style>
 </head>
 <body>
-  <img src="logo.png" alt="Logo Rumbo. Alpha" class="app-icon" style="object-fit: cover;" />
-    </div>
+  <div class="container">
+    <img src="logo.png" alt="Logo Rumbo. Alpha" class="app-icon" />
 
-    <div class="badge">VERSIÓN ALPHA v1.0 • ANDROID</div>
+    <div class="badge">VERSIÓN ALPHA v0.0.1 • ANDROID</div>
     <h1>Rumbo.</h1>
     <p class="subtitle">
       Navegación GPS ligera, rápida y sin suscripciones. Mapas vectoriales en tiempo real, guía por voz en español, alerta de radares y atajos inteligentes.
     </p>
 
-    <!-- REEMPLAZÁ EL HREF DE ABAJO POR EL LINK DE TU RELEASE EN GITHUB -->
-    <a class="download-btn" href="https://github.com/tomas2015mino-dotcom/rumbo-app/releases/download/v0.0.1-alpha/Rumbo-ALPHA.0.0.1.apk">
-      <span>⬇ Descargar Rumbo. (APK)</span>
+    <a class="download-btn" href="PEGA_AQUI_EL_LINK_DE_TU_RUMBO_APK">
+      <span class="material-symbols-rounded">download</span>
+      <span>Descargar Rumbo. (APK)</span>
     </a>
     <div class="meta">Android 8.0 o superior • 100% Gratuita • Sin anuncios</div>
 
