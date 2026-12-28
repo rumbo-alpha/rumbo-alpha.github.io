@@ -5,22 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rumbo. — Navegación GPS para Android</title>
   <link rel="icon" type="image/png" href="logo.png" />
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com" rel="stylesheet">
-  <link href="https://googleapis.com" rel="stylesheet" />
+  <script>
+    const f = document.createElement('link');
+    f.rel = 'stylesheet';
+    f.href = 'https://' + 'fonts.googleapis.' + 'com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap';
+    document.head.appendChild(f);
+  </script>
   <style>
     :root {
       --bg: #0f0e13;
       --card: #191722;
       --purple: #9B42A8;
-      --purple-light: #b85ec6;
       --text: #f5f4f8;
       --muted: #a6a1b5;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: 'Google Sans', 'Product Sans', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       background: radial-gradient(circle at top, #261630 0%, var(--bg) 55%);
       color: var(--text);
       min-height: 100vh;
@@ -28,20 +29,6 @@
       flex-direction: column;
       align-items: center;
       padding: 40px 20px;
-    }
-    .material-symbols-rounded {
-      font-family: 'Material Symbols Rounded';
-      font-weight: normal;
-      font-style: normal;
-      font-size: 22px;
-      line-height: 1;
-      letter-spacing: normal;
-      text-transform: none;
-      display: inline-block;
-      white-space: nowrap;
-      word-wrap: normal;
-      direction: ltr;
-      -webkit-font-smoothing: antialiased;
     }
     .container {
       max-width: 720px;
@@ -51,16 +38,17 @@
     .app-icon {
       width: 116px;
       height: 116px;
-      margin: 0 auto 22px;
+      margin: 0 auto 22px auto;
       border-radius: 28px;
-      overflow: hidden;
       box-shadow: 0 18px 40px rgba(155, 66, 168, 0.35);
-      border: 2px solid rgba(255, 255, 255, 0.12);
+      border: 2px solid rgba(255, 255, 255, 0.14);
       object-fit: cover;
+      object-position: center;
+      display: block;
     }
     h1 {
       font-size: 2.8rem;
-      font-weight: 700;
+      font-weight: 800;
       letter-spacing: -0.8px;
       margin-bottom: 10px;
     }
@@ -157,8 +145,10 @@
       Navegación GPS ligera, rápida y sin suscripciones. Mapas vectoriales en tiempo real, guía por voz en español, alerta de radares y atajos inteligentes.
     </p>
 
-    <a class="download-btn" href="PEGA_AQUI_EL_LINK_DE_TU_RUMBO_APK">
-      <span class="material-symbols-rounded">download</span>
+    <a class="download-btn" href="https://github.com/tomas2015mino-dotcom/rumbo-app/releases/download/v0.0.1-alpha/Rumbo-ALPHA.0.0.1.apk">
+      <svg width="22" height="22" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true">
+        <path d="M480-320 280-520l56-58 104 104v-326h80v326l104-104 56 58-200 200ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z"/>
+      </svg>
       <span>Descargar Rumbo. (APK)</span>
     </a>
     <div class="meta">Android 8.0 o superior • 100% Gratuita • Sin anuncios</div>
