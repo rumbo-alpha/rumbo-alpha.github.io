@@ -1,6 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "0.0.2",
-  "notes": "Versión inicial Alpha con mapas vectoriales, guía por voz en español y radar de cámaras.",
+  "versionCode": 3,
+  "versionName": "0.0.3",
+  "notes": "• Pantalla de bienvenida con el logo oficial de Rumbo.\n• Nuevo menú de Configuración: personalizá tema, color de ruta, vista 3D y voz.\n• Actualizaciones automáticas integradas dentro de la app.
+",
   "apkUrl": "https://github.com/rumbo-alpha/rumbo-alpha.github.io/releases/download/v0.0.1-alpha/Rumbo-ALPHA.0.0.1.apk"
 }
